@@ -52,6 +52,6 @@
     @include shadow;
 
     @media (max-width: $breakpoint-md-max) {
-        gap: var(--layout-padding-y);
+        gap: calc(var(--layout-padding-y) * 5);
     }
 }
